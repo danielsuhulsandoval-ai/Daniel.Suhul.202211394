@@ -1,0 +1,30 @@
+h2{
+    text-align: center;
+}
+form{
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    margin: auto;
+}
+
+form input,
+form label,
+form button,
+form select, form file{
+    display: block;
+    margin-bottom: 5px;
+    width: 100%;
+    font-size: 20px;
+    border-radius: 5px;
+}
+fieldset{
+    margin-bottom: 5px;
+    display: flex;
+}
+#interses{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+

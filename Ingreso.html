@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/estilo.css">
+   
+</head>
+<body>
+    <a href="index.html">
+    <img src="imagenes/flecha.png" alt="Regresar" >
+</a>
+<form > 
+   
+
+        <form action="">
+            <label for="time">hora</label>
+            <input type="time" name="tmeHora" id="tmeHora">
+            <label for="clrColor">Color favorito</label>
+            <input type="color" name="clrColor" id="clrColor">
+            <label for="dttfe">Fecha</label>
+            <input type="datetime-local" name="dttfe" id="dttfe">
+            <label for="numFav"></label>
+            <input type="number" name="numFav" id="numFav" max="20" min="1" step="2">
+            <fieldset>
+                <legend> fecha</legend>
+                <label for="mthMes">Mes</label>
+                <input type="month" name="mthMes" id="mthMes">
+                
+            </fieldset>
+            
+            <label for="">Subir Documento</label>
+            <input type="file" name="fleDoc" id="fleDoc">
+            <button type="submit">Enviar Datos</button>
+
+            <label for="lstNivelAcad">Nivel Academico</label>
+            <select name="lstNivelAcad" id="lstNivelAcad">
+               <option value="0">Sin Estudio</option>
+                <option value="1">Primaria</option>
+                 <option value="2">Basico</option>
+                  <option value="3">Diversificado</option>
+                   <option value="4">Tecnico Universitario</option>
+                    <option value="5">licenciatura</option>
+                     <option value="6">maestria</option>
+                      <option value="7">Doctorado</option>
+            </select>
+
+             <fieldset>
+                <legend>Genero</legend>
+                <label for="optGenero">Genero</label>
+                <label for="optGeneroFemenino">Femenino</label>
+                <input type="radio" name="optGenero" id="optGeneroFemenino">
+                <label for="optGeneroMasculino">Masculino</label>
+                <input type="radio" name="optGenero" id="optGeneroMasculino">
+            </fieldset>
+        </form>
+    </main>
+</form>
+</body>
+</html>

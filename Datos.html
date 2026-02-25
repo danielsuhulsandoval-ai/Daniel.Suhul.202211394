@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrarse</title>
+    <link rel="stylesheet" href="css/estilo.css">
+
+</head>
+<body>
+
+   <a href="index.html">
+    <img src="imagenes/flecha.png" alt="Regresar" >
+</a>
+
+    <form>
+        <p>Registrarse</p>
+        <label for="text">Nombre(s):</label><br>
+        <input type="text" name="txtNombre" id="txtNombre">
+        <label for="text">Apellido(s)</label>
+        <input type="text" name="txtApellido" id="txtApellido">
+        <label for="tel">Teléfono</label>
+        <input type="tel" name="numTelenono" id="numTelenono">
+        <label for="date">Fechas de Nacimiento</label>
+        <input type="date" name="dtFecha" id="dtFecha">
+        <fieldset>
+        <legend>Género</legend>
+        <label for="optGeneroFemenino">Femenino</label>
+        <input type="radio" name="optGenero" id="optGeneroFemenino">
+        <label for="optGeneroMasculino">Masculino</label>
+        <input type="radio" name="optGenero" id="optGeneroMasculino"> <label for="">
+        </fieldset>
+        
+        <fieldset id="intereses">
+        <legend>intereses</legend>
+        <label for="chkEducacion">Educación</label>
+        <input type="checkbox" name="chkEducacion" id="chkEducacion">
+        <label for="chkDeportes">Deportes</label>
+        <input type="checkbox" name="chkDeportes" id="chkDeportes">
+        <label for="chkArte">Arte</label>
+        <input type="checkbox" name="chkArte" id="chkArte">
+        <label for="chkOcio">Ocio</label>
+        <input type="checkbox" name="chkOcio" id="chkOcio">
+        </fieldset>
+
+        <button type="submit">Registrarse</button>
+    </form>
+
+</body>
+</html>
